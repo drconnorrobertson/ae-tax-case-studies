@@ -30,7 +30,7 @@
       "title": "Illustrative duplicate owner expense",
       "trigger": "This fictional case concerns one purchase recorded through several payment systems.",
       "principle": "The learning objective is tracing one underlying expenditure. A reimbursement, imported card line and vendor invoice should be connected before a reviewer evaluates the expense.",
-      "example": "A fictional consultant requests reimbursement for a software bill that a bookkeeper already recorded from a personal card statement.",
+      "example": "A consultant requests $240 in reimbursement for a software invoice. The same $240 invoice already appears in the expense ledger from an imported personal card statement. Match the invoice number, purchase date, and card statement to the reimbursement. If both entries trace to one purchase, retain the original evidence and the approved correction showing how the expense and amount owed to the owner were reconciled.",
       "checks": [
         "Vendor receipt duplicated",
         "Payment owner unclear",
