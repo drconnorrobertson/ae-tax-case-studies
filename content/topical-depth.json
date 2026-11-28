@@ -28,9 +28,9 @@
     },
     {
       "title": "Illustrative duplicate owner expense",
-      "trigger": "This fictional case concerns one purchase recorded through several payment systems.",
+      "trigger": "Use this fictional case to identify duplicate expenses and tell a duplicate ledger entry from a repeated reimbursement.",
       "principle": "The learning objective is tracing one underlying expenditure. A reimbursement, imported card line and vendor invoice should be connected before a reviewer evaluates the expense.",
-      "example": "A consultant requests $240 in reimbursement for a software invoice. The same $240 invoice already appears in the expense ledger from an imported personal card statement. Match the invoice number, purchase date, and card statement to the reimbursement. If both entries trace to one purchase, retain the original evidence and the approved correction showing how the expense and amount owed to the owner were reconciled.",
+      "example": "A consultant requests $240 for a software invoice. The same invoice appears in the ledger from an imported card statement. Match the invoice number, purchase date, and payment evidence before treating the two records as separate purchases. Now suppose the ledger shows only one expense, but the reimbursement appears twice in the payment log. Verify whether both payments cleared and whether one was reversed. In the first situation the expense record may be duplicated. In the second the cash payment may be duplicated while the expense is recorded once. Keep the supporting records and assign an approver to document the correction.",
       "checks": [
         "Vendor receipt duplicated",
         "Payment owner unclear",
