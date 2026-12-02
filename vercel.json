@@ -6,6 +6,901 @@
       "source": "/blog/:path*",
       "destination": "/guides/",
       "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/advance-authorization-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/hotel-refund-discovered/",
+      "destination": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/expense-report-timing-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/business-purpose-note-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/excess-return-unconfirmed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/payroll-treatment-unresolved/",
+      "destination": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/book-adjustment-pending/",
+      "destination": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/reviewer-question-unanswered/",
+      "destination": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/future-advance-control-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-travel-advance-overpayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/payment-owner-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/refund-overlooked/",
+      "destination": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/bank-import-misclassified/",
+      "destination": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/owner-balance-misstated/",
+      "destination": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/prior-year-entry-uncertain/",
+      "destination": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/correction-approver-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/duplicate-control-untested/",
+      "destination": "/scenario-lab/deep-dive/illustrative-duplicate-owner-expense/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/opening-basis-unavailable/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/capital-contribution-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/prior-distribution-forgotten/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/current-income-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/debt-basis-substituted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/nondeductible-expense-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/distribution-date-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/form-7203-handoff-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/next-payment-unreviewed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-distribution-mismatch/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/loan-agreement-unavailable/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/lender-identity-ambiguous/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/advance-evidence-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/prior-loss-history-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/debt-basis-unreconciled/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/interest-bundled-with-principal/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/repayment-date-disputed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/tax-character-conclusion-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/remaining-balance-unconfirmed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-shareholder-debt-repayment/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/old-role-carried-forward/",
+      "destination": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/current-duties-undocumented/",
+      "destination": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/hours-estimate-unsupported/",
+      "destination": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/comparison-data-mismatched/",
+      "destination": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/bonus-history-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/distribution-context-ignored/",
+      "destination": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/reviewer-method-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/payroll-instruction-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/midyear-change-overlooked/",
+      "destination": "/scenario-lab/deep-dive/illustrative-owner-compensation-transition/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/employee-omitted-from-census/",
+      "destination": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/hire-date-inconsistent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/hours-record-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/compensation-definition-unknown/",
+      "destination": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/related-employer-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/owner-attribution-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/payroll-totals-unmatched/",
+      "destination": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/administrator-response-pending/",
+      "destination": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/funding-prematurely-approved/",
+      "destination": "/scenario-lab/deep-dive/illustrative-retirement-census-gap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/old-baseline-unreconciled/",
+      "destination": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/new-revenue-overstated/",
+      "destination": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/cost-forecast-unchanged/",
+      "destination": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/household-income-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/withholding-update-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/federal-payment-unmatched/",
+      "destination": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/state-payment-overlooked/",
+      "destination": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/timing-analysis-unresolved/",
+      "destination": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/revised-instruction-undocumented/",
+      "destination": "/scenario-lab/deep-dive/illustrative-estimated-tax-revision/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/contract-terms-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/deposit-refundability-unknown/",
+      "destination": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/job-start-uncertain/",
+      "destination": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/accounting-method-unstated/",
+      "destination": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/material-commitment-ignored/",
+      "destination": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/owner-withdrawal-proposed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/revenue-posting-inconsistent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/reviewer-conclusion-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/period-end-balance-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-contractor-deposit-timing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/purchase-terms-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/deposit-treated-as-full-cost/",
+      "destination": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/delivery-proof-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/installation-unfinished/",
+      "destination": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/testing-date-unrecorded/",
+      "destination": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/service-date-assumed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/old-asset-still-listed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/tax-year-rule-unchecked/",
+      "destination": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/schedule-update-pending/",
+      "destination": "/scenario-lab/deep-dive/illustrative-equipment-installation-delay/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/land-value-unsupported/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/purchase-allocation-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/loan-fee-bundled/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/insurance-prepayment-capitalized/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/tax-proration-ignored/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/seller-credit-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/payment-trail-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/preparer-approval-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/asset-opening-balance-wrong/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-closing-allocation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/unit-locations-combined/",
+      "destination": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/draws-treated-as-assets/",
+      "destination": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/change-order-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/direct-purchase-duplicated/",
+      "destination": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/retainage-unresolved/",
+      "destination": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/phase-dates-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/readiness-unverified/",
+      "destination": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/old-component-history-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/final-asset-schedule-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-phased-rental-renovation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/guest-days-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/family-stays-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/maintenance-purpose-unsupported/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/blocked-days-assumed-personal/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/related-person-use-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/expense-allocation-unexplained/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/calendar-sources-disagree/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/preparer-classification-pending/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/future-logging-unchanged/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-owner-use-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-str-service-classification/service-wording-vague/",
+      "destination": "/scenario-lab/deep-dive/illustrative-str-service-classification/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-str-service-classification/actual-cleaning-log-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-str-service-classification/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-str-service-classification/guest-charge-bundled/",
+      "destination": "/scenario-lab/deep-dive/illustrative-str-service-classification/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-str-service-classification/staff-role-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-str-service-classification/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-str-service-classification/stay-averages-unsupported/",
+      "destination": "/scenario-lab/deep-dive/illustrative-str-service-classification/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-str-service-classification/owner-time-overstated/",
+      "destination": "/scenario-lab/deep-dive/illustrative-str-service-classification/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-str-service-classification/reporting-assumption-premature/",
+      "destination": "/scenario-lab/deep-dive/illustrative-str-service-classification/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-str-service-classification/preparer-conclusion-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-str-service-classification/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-str-service-classification/next-booking-policy-changed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-str-service-classification/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-loss-review/deduction-estimate-mistaken-for-savings/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-loss-review/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-loss-review/basis-schedule-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-loss-review/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-loss-review/at-risk-facts-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-loss-review/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-loss-review/passive-status-assumed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-loss-review/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-loss-review/participation-log-unsupported/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-loss-review/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-loss-review/carryforward-history-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-loss-review/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-loss-review/household-income-unknown/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-loss-review/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-loss-review/state-treatment-ignored/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-loss-review/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-loss-review/preparer-usable-loss-review-pending/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-loss-review/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/estate-facts-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/valuation-date-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/appraisal-unavailable/",
+      "destination": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/ownership-share-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/later-improvements-bundled/",
+      "destination": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/land-allocation-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/prior-use-unknown/",
+      "destination": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/preparer-basis-not-approved/",
+      "destination": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/study-pool-premature/",
+      "destination": "/scenario-lab/deep-dive/illustrative-inherited-rental-records/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/old-report-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/asset-identifiers-changed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/furniture-duplicated/",
+      "destination": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/later-additions-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/prior-elections-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/schedule-totals-unmatched/",
+      "destination": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/new-methodology-unexplained/",
+      "destination": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/preparer-acceptance-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/version-history-lost/",
+      "destination": "/scenario-lab/deep-dive/illustrative-prior-study-overlap/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/payoff-source-uncertain/",
+      "destination": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/repair-payment-mixed/",
+      "destination": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/personal-transfer-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/account-bridge-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/interest-statement-unmatched/",
+      "destination": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/debt-use-allocation-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/prior-loan-history-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/preparer-conclusion-unresolved/",
+      "destination": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/future-tracing-control-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-refinance-proceeds-tracing/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/original-basis-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/depreciation-schedule-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/replacement-history-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/furniture-allocation-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/selling-cost-duplicated/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/mortgage-payoff-confused-with-basis/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/report-revisions-lost/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/recapture-review-unfinished/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/final-asset-closure-pending/",
+      "destination": "/scenario-lab/deep-dive/illustrative-rental-sale-reconciliation/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/filed-year-omitted/",
+      "destination": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/election-statement-unavailable/",
+      "destination": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/basis-rollforward-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/asset-schedule-incomplete/",
+      "destination": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/notice-response-unknown/",
+      "destination": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/carryforward-unmatched/",
+      "destination": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/old-adviser-explanation-absent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/new-scope-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/missing-record-owner-unassigned/",
+      "destination": "/scenario-lab/deep-dive/illustrative-adviser-transition-gaps/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/deliverable-wording-inconsistent/",
+      "destination": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/entity-count-unstated/",
+      "destination": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/preparation-assumed-included/",
+      "destination": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/implementation-owner-missing/",
+      "destination": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/recurring-fee-overlooked/",
+      "destination": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/cancellation-terms-ignored/",
+      "destination": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/projection-baseline-unclear/",
+      "destination": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/credentials-unverified/",
+      "destination": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/signed-scope-not-reconciled/",
+      "destination": "/scenario-lab/deep-dive/illustrative-tax-proposal-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/editorial-standards/",
+      "destination": "https://www.aetaxadvisors.com/editorial-policy/",
+      "permanent": true
     }
   ],
   "buildCommand": "node scripts/seo-production.cjs",
